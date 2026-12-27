@@ -1,7 +1,7 @@
 // Full Case Study content, keyed by project slug. Projects without an entry
 // show their header and cover only, until their Case Study is written.
 //
-// Sources are each project's own repo: CONTEXT.md (glossary), docs/adr/ and its
+// Sources are each project's own repo: GLOSSARY.md (glossary), docs/adr/ and its
 // notes. No client names; product names only.
 
 export type CaseStudy = {

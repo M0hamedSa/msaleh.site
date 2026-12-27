@@ -1,6 +1,6 @@
 # Build spec: msaleh.site
 
-Status: **draft for confirmation** (2026-10-21). Vocabulary follows `CONTEXT.md`.
+Status: **draft for confirmation** (2026-10-21). Vocabulary follows `GLOSSARY.md`.
 Effect codes (E01, C16, …) refer to cards in the Motion Library:
 https://claude.ai/artifact/GxGEV68JmyVPg2WBtdx9vr
 
@@ -72,7 +72,7 @@ The accent was orange/amber in the Motion Library picks; changed to red in both 
 3. **Constraints:** for example, offline factory floors, Arabic/English, a legacy SQL Server.
 4. *(Removed 2026-10-21.)* The C1 architecture diagram, then a build-log strip, were tried here and dropped: a drawn diagram couldn't be kept accurate.
 5. *(Removed 2026-10-27.)* Under the Hood (C26), a flashlight over real code comments, was dropped at the owner's request; the parts are now numbered 01 problem, 02 constraints, 03 decisions, 04 outcome.
-6. **Three key decisions:** each with its trade-off, taken from the repo's ADRs and `CONTEXT.md`.
+6. **Three key decisions:** each with its trade-off, taken from the repo's ADRs and `GLOSSARY.md`.
 7. **Outcome:** numbers or qualitative results, plus screens. Then the ask (`case-ask.tsx`, 2026-10-27): "Want to hear how {Project} was built?" with the email and a "Write to me" button, on every Case Study, the unwritten ones too.
 8. **Next project:** the next Case Study as a large link at the end of the page. It plays once on entering view (C16 name reveal, image wipe) and opens by click with the C40 morph. Replaced C15 on 2026-10-21: scroll-driven opening proved unreliable (pinning felt stuck, the hand-off popped).
 
